@@ -1,0 +1,8 @@
+# backend
+backend/venv/
+backend/.env
+
+# frontend
+front/node_modules/
+front/.nuxt/
+front/dist/
